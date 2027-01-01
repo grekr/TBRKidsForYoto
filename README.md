@@ -172,6 +172,8 @@ Nothing private is stored in the project folder.
 ## Notes
 | Claude was used while creating this tool.
 | This does create an internet call to access the TBR Kids Podcast.
+| A Raspberry Pi works really well for this.
+| I pushed this out quickly for the new year, I haven't tested the Mac and Windows.
 
 ## License
 
