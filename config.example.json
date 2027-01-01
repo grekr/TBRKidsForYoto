@@ -1,0 +1,35 @@
+{
+  "client_id": "tpc_YOUR_CLIENT_ID",
+  "start_date": "2026-01-01",
+  "days_on_card": 4,
+  "order": "today_first",
+  "resume_timeout": 600,
+  "bible_dir": "/path/to/your/Bible audiobook",
+  "work_dir": "/path/to/BibleCards/work",
+  "full_dir": "/path/to/BibleCards/BibleandTBRKids",
+  "sensitive_dir": "/path/to/BibleCards/BibleandTBRKidsSensitive",
+  "feed_url": "https://feed.podbean.com/thebiblerecapkids/feed.xml",
+  "roundups": "append",
+  "gap_seconds": 1.5,
+  "bitrate": "128k",
+  "difficult_topics_file": "",
+  "ffmpeg": "",
+  "ffprobe": "",
+  "healthcheck_url": "",
+  "cards": [
+    {
+      "title": "Bible + TBR Kids",
+      "version": "full",
+      "cover_image": "",
+      "track_icon": "",
+      "card_id": ""
+    },
+    {
+      "title": "Bible + TBR Kids (Sensitive left out)",
+      "version": "sensitive",
+      "cover_image": "",
+      "track_icon": "",
+      "card_id": ""
+    }
+  ]
+}
