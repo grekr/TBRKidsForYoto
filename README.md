@@ -169,6 +169,10 @@ Nothing private is stored in the project folder.
 | Cards not changing | The player updates when online and idle, e.g. on its charger. Check `run.log`. |
 | Network errors | Downloads and Yoto calls retry automatically; the 07:30 run catches up. |
 
+## Notes
+| Claude was used while creating this tool.
+| This does create an internet call to access the TBR Kids Podcast.
+
 ## License
 
 MIT. See [LICENSE](LICENSE). This covers the code only.
